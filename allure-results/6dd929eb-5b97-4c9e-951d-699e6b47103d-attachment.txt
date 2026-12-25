@@ -1,0 +1,2 @@
+Downloaded file: genxevo-profile-course-guide.pdf
+Saved at: C:\Playwright_Projects\Playwright_POM_1\test-results\practice2-Handle-file-download-chromium\genxevo-profile-course-guide.pdf

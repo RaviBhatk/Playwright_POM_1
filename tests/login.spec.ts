@@ -1,12 +1,14 @@
-import { test, expect } from '@playwright/test';
-import LoginPage from '../pages/login';
+import { test } from '@playwright/test';
+import { LoginPage } from '../pages/LoginPage';
 
+test('Login Test', async ({ page }) => {
 
-test('test', async ({ page }) => {
-    
-  const Login = new LoginPage(page);
+  const login = new LoginPage(page);
 
-  await Login.gotoLoginPage();
-  await Login.login('tomsmith', 'SuperSecretPassword!');
+  await login.gotoLoginPage();
+
+  await login.login('standard_user', 'secret_sauce');
+
+  await login.verifyLoginSuccess();
 
 });
